@@ -10,7 +10,7 @@ jobs:
         run: |
           Invoke-WebRequest https://bin.equinox.io/c/bNyj1mQVY4c/ngrok-stable-windows-amd64.zip -OutFile ngrok.zip
           Expand-Archive ngrok.zip
-          ./ngrok.exe authtoken cr_31aNDmB7DkFEuA1vTo01dncK2So
+          ./ngrok.exe authtoken 31aNpds2Mt309HbuuiSpeEoLtTJ_7oGRFNts1P9MW4L5xHhpj
 
       - name: Enable RDP
         run: |
